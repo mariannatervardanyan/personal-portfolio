@@ -1,1 +1,40 @@
 
+/* =========================================================
+   MARIANNA TER-VARDANYAN — PERSONAL PORTFOLIO
+   Design system: navy, soft blue-grey, white, subtle gold.
+   ========================================================= */
+:root {
+  --bg: #F7F9FC;
+  --surface: #FFFFFF;
+  --surface-alt: #E8EEF5;
+  --navy: #17243A;
+  --navy-2: #263B59;
+  --body: #526078;
+  --muted: #7D899B;
+  --blue: #456B9A;
+  --blue-dark: #263B59;
+  --gold: #B89550;
+  --line: #DCE3ED;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: "DM Sans", sans-serif;
+  --display: "Manrope", sans-serif;
+  --container: 1180px;
+  --shadow: 0 22px 60px rgba(23,36,58,.08);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+body { margin: 0; background: var(--bg); color: var(--navy); font-family: var(--sans); font-size: 15px; line-height: 1.75; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+button, input, select, textarea { font: inherit; }
+img { display: block; max-width: 100%; }
+.container { width: min(var(--container), calc(100% - 64px)); margin-inline: auto; }
+.section-pad { padding: 112px 0; }
+.section { position: relative; }
+.section-muted { background: var(--surface-alt); }
+.skip-link { position: absolute; z-index: 1000; left: 16px; top: -60px; padding: 10px 16px; background: var(--navy); color: white; }
+.skip-link:focus { top: 12px; }
+.site-header { position: sticky; top: 0; z-index: 100; background: rgba(247,249,252,.92); border-bottom: 1px solid rgba(220,227,237,.8); backdrop-filter: blur(18px); }
+.nav { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 32px; }
+.brand { display: inline-flex; align-items: center; gap: 12px; flex-shrink: 0; }
+.brand-mark { width: 39px; height: 39px; display: grid; place-items: center; border: 1px solid var(--gold); color: var(--navy); font: 700 13px var(--display); letter-spacing: -.06em; }
+.brand-name { display: block; font: 800 10px/1.35 var(--display); letter-spacing: .11em; }
