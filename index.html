@@ -4,30 +4,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Marianna Ter-Vardanyan — Head of International Business Development & Partnerships. Business growth, affiliate marketing, strategic partnerships and website development.">
-  <meta name="author" content="Marianna Ter-Vardanyan">
-  <title>Marianna Ter-Vardanyan | Business Development & Digital Growth</title>
+  <meta name="description" content="Marianna Ter-Vardanyan — International Business Development & Partnerships Professional. Affiliate growth, strategic partnerships and website development.">
+  <title>Marianna Ter-Vardanyan | Business Development & Digital Solutions</title>
 
-  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <style>
     /* =========================================
-       1. GLOBAL SETTINGS & COLORS
+       1. GLOBAL STYLES
     ========================================= */
     :root {
       --navy: #172B4D;
       --blue: #315F96;
       --blue-light: #EAF1F9;
-      --blue-soft: #F3F7FC;
+      --blue-soft: #F4F7FB;
       --white: #FFFFFF;
       --text: #26364B;
       --muted: #69788D;
       --border: #E1E8F0;
-      --shadow: 0 12px 35px rgba(23, 43, 77, 0.07);
-      --radius: 14px;
+      --shadow: 0 12px 35px rgba(23,43,77,.07);
+      --radius: 13px;
     }
 
     * {
@@ -50,8 +48,8 @@
     }
 
     a {
-      text-decoration: none;
       color: inherit;
+      text-decoration: none;
     }
 
     .container {
@@ -60,11 +58,7 @@
     }
 
     .section {
-      padding: 66px 0;
-    }
-
-    .section-heading {
-      margin-bottom: 28px;
+      padding: 62px 0;
     }
 
     .eyebrow {
@@ -85,21 +79,25 @@
       letter-spacing: -1px;
     }
 
+    .section-heading {
+      margin-bottom: 27px;
+    }
+
     .section-description {
-      max-width: 650px;
+      max-width: 680px;
       color: var(--muted);
       margin-top: 10px;
-      font-size: 15px;
+      font-size: 14px;
     }
 
     /* =========================================
-       2. HEADER & NAVIGATION
+       2. HEADER
     ========================================= */
     .header {
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(255, 255, 255, 0.96);
+      background: rgba(255,255,255,.96);
       border-bottom: 1px solid var(--border);
       backdrop-filter: blur(12px);
     }
@@ -117,7 +115,7 @@
       color: var(--navy);
       font-size: 20px;
       font-weight: 800;
-      letter-spacing: -0.7px;
+      letter-spacing: -.7px;
       white-space: nowrap;
     }
 
@@ -128,7 +126,7 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 25px;
+      gap: 23px;
       list-style: none;
     }
 
@@ -136,7 +134,7 @@
       color: var(--text);
       font-size: 13px;
       font-weight: 600;
-      transition: color 0.25s ease;
+      transition: color .2s ease;
     }
 
     .nav-links a:hover {
@@ -155,22 +153,55 @@
     }
 
     /* =========================================
-       3. HERO SECTION
+       3. HERO — PHOTO LEFT, TEXT RIGHT
     ========================================= */
     .hero {
-      background: linear-gradient(115deg, #F5F8FC 0%, #FFFFFF 72%);
-      padding: 65px 0 68px;
+      background: linear-gradient(115deg, #F3F7FC 0%, #FFFFFF 75%);
+      padding: 58px 0 62px;
     }
 
     .hero-grid {
       display: grid;
-      grid-template-columns: 1.35fr 0.75fr;
+      grid-template-columns: .78fr 1.22fr;
       align-items: center;
-      gap: 65px;
+      gap: 55px;
     }
 
-    .hero-content {
-      max-width: 680px;
+    .hero-photo-wrap {
+      position: relative;
+      max-width: 360px;
+      width: 100%;
+    }
+
+    .hero-photo {
+      display: block;
+      width: 100%;
+      height: 430px;
+      object-fit: cover;
+      object-position: center 25%;
+      border-radius: 13px;
+      box-shadow: var(--shadow);
+      background: var(--blue-light);
+    }
+
+    .photo-caption {
+      position: absolute;
+      bottom: 16px;
+      right: -20px;
+      background: var(--white);
+      padding: 12px 16px;
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+      color: var(--navy);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .photo-caption span {
+      display: block;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 500;
     }
 
     .availability {
@@ -181,9 +212,9 @@
       color: var(--navy);
       padding: 7px 12px;
       border-radius: 30px;
-      font-size: 12px;
+      font-size: 11px;
       font-weight: 700;
-      margin-bottom: 20px;
+      margin-bottom: 17px;
     }
 
     .availability-dot {
@@ -195,11 +226,11 @@
 
     .hero h1 {
       font-family: 'Manrope', sans-serif;
-      font-size: clamp(36px, 5vw, 57px);
+      font-size: clamp(35px, 4.5vw, 52px);
       line-height: 1.12;
-      letter-spacing: -2.3px;
+      letter-spacing: -2px;
       color: var(--navy);
-      margin-bottom: 16px;
+      margin-bottom: 13px;
     }
 
     .hero h1 span {
@@ -210,32 +241,32 @@
       color: var(--blue);
       font-size: 17px;
       font-weight: 700;
+      line-height: 1.45;
       margin-bottom: 15px;
     }
 
     .hero-description {
-      max-width: 620px;
       color: var(--muted);
-      font-size: 15px;
+      font-size: 14px;
       line-height: 1.8;
-      margin-bottom: 25px;
+      margin-bottom: 23px;
     }
 
     .hero-buttons {
       display: flex;
       flex-wrap: wrap;
-      gap: 12px;
+      gap: 11px;
     }
 
     .btn {
       display: inline-flex;
       justify-content: center;
       align-items: center;
-      padding: 12px 21px;
+      padding: 12px 20px;
       border-radius: 7px;
       font-size: 13px;
       font-weight: 700;
-      transition: all 0.25s ease;
+      transition: all .25s ease;
     }
 
     .btn-primary {
@@ -259,44 +290,6 @@
       border-color: var(--blue);
     }
 
-    .hero-photo-wrap {
-      position: relative;
-      max-width: 350px;
-      justify-self: end;
-      width: 100%;
-    }
-
-    .hero-photo {
-      display: block;
-      width: 100%;
-      height: 410px;
-      object-fit: cover;
-      object-position: center 25%;
-      border-radius: 13px;
-      box-shadow: var(--shadow);
-      background: var(--blue-light);
-    }
-
-    .photo-caption {
-      position: absolute;
-      bottom: 15px;
-      left: -25px;
-      background: var(--white);
-      padding: 13px 18px;
-      border-radius: 9px;
-      box-shadow: var(--shadow);
-      color: var(--navy);
-      font-size: 12px;
-      font-weight: 700;
-    }
-
-    .photo-caption span {
-      display: block;
-      color: var(--muted);
-      font-size: 11px;
-      font-weight: 500;
-    }
-
     /* =========================================
        4. EXPERIENCE HIGHLIGHTS
     ========================================= */
@@ -312,7 +305,7 @@
     }
 
     .highlight {
-      padding: 24px 15px;
+      padding: 23px 12px;
       text-align: center;
       border-right: 1px solid var(--border);
     }
@@ -335,36 +328,36 @@
     }
 
     /* =========================================
-       5. ABOUT SECTION
+       5. ABOUT
     ========================================= */
     .about-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 45px;
+      grid-template-columns: 1.3fr .7fr;
+      gap: 42px;
       align-items: start;
     }
 
     .about-text p {
       color: var(--muted);
       font-size: 14px;
-      margin-bottom: 14px;
+      margin-bottom: 13px;
     }
 
     .about-note {
       background: var(--blue-soft);
       border-left: 3px solid var(--blue);
-      padding: 18px 20px;
+      padding: 16px 19px;
       border-radius: 0 9px 9px 0;
       color: var(--navy);
-      font-size: 14px;
+      font-size: 13px;
       font-weight: 600;
-      margin-top: 20px;
+      margin-top: 17px;
     }
 
     .strengths {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
+      grid-template-columns: 1fr;
+      gap: 9px;
     }
 
     .strength {
@@ -372,8 +365,8 @@
       gap: 10px;
       align-items: flex-start;
       background: var(--blue-soft);
-      padding: 14px;
-      border-radius: 9px;
+      padding: 11px 13px;
+      border-radius: 8px;
       color: var(--navy);
       font-size: 13px;
       font-weight: 600;
@@ -381,106 +374,189 @@
 
     .strength-icon {
       color: var(--blue);
-      font-size: 17px;
+      font-size: 16px;
       line-height: 1.3;
+      font-weight: 800;
     }
 
     /* =========================================
-       6. EXPERTISE / SERVICES
+       6. TWO SPECIALIZATIONS
     ========================================= */
-    .expertise-section {
+    .specializations {
       background: var(--blue-soft);
     }
 
+    .specialization-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .specialization-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 27px;
+      transition: all .25s ease;
+    }
+
+    .specialization-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+      border-color: #B9CBE0;
+    }
+
+    .specialization-number {
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      margin-bottom: 12px;
+    }
+
+    .specialization-card h3 {
+      font-family: 'Manrope', sans-serif;
+      color: var(--navy);
+      font-size: 20px;
+      line-height: 1.3;
+      margin-bottom: 11px;
+    }
+
+    .specialization-card p {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 18px;
+    }
+
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .skill-tag {
+      background: var(--blue-light);
+      color: var(--navy);
+      padding: 7px 11px;
+      border-radius: 5px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    /* =========================================
+       7. EXPERTISE
+    ========================================= */
     .expertise-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 17px;
+      gap: 14px;
     }
 
     .expertise-card {
       background: var(--white);
       border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 23px;
-      transition: all 0.25s ease;
+      border-radius: 10px;
+      padding: 20px;
+      transition: all .25s ease;
     }
 
     .expertise-card:hover {
-      transform: translateY(-5px);
+      transform: translateY(-4px);
       box-shadow: var(--shadow);
       border-color: #B9CBE0;
-    }
-
-    .card-number {
-      color: var(--blue);
-      font-family: 'Manrope', sans-serif;
-      font-size: 13px;
-      font-weight: 800;
-      margin-bottom: 14px;
     }
 
     .expertise-card h3 {
       font-family: 'Manrope', sans-serif;
       color: var(--navy);
-      font-size: 17px;
+      font-size: 15px;
+      line-height: 1.4;
+    }
+
+    .expertise-card .arrow {
+      color: var(--blue);
+      font-weight: 800;
+      margin-right: 6px;
+    }
+
+    /* =========================================
+       8. MARKETS & INDUSTRIES
+    ========================================= */
+    .markets-section {
+      background: var(--blue-soft);
+    }
+
+    .markets-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .market-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 22px;
+      transition: all .25s ease;
+    }
+
+    .market-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+      border-color: #B9CBE0;
+    }
+
+    .market-number {
+      color: var(--blue);
+      font-family: 'Manrope', sans-serif;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      margin-bottom: 12px;
+    }
+
+    .market-card h3 {
+      color: var(--navy);
+      font-family: 'Manrope', sans-serif;
+      font-size: 16px;
+      line-height: 1.4;
       margin-bottom: 9px;
     }
 
-    .expertise-card p {
+    .market-card p {
       color: var(--muted);
-      font-size: 13px;
-      line-height: 1.7;
+      font-size: 12px;
+      line-height: 1.75;
     }
 
     /* =========================================
-       7. INDUSTRIES
-    ========================================= */
-    .industry-grid {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .industry {
-      background: var(--blue-light);
-      color: var(--navy);
-      padding: 10px 16px;
-      border-radius: 6px;
-      font-size: 13px;
-      font-weight: 700;
-      transition: all 0.2s ease;
-    }
-
-    .industry:hover {
-      background: var(--navy);
-      color: var(--white);
-    }
-
-    /* =========================================
-       8. DIGITAL PROJECTS
+       9. WEBSITE & DIGITAL PROJECTS
     ========================================= */
     .projects-section {
-      background: var(--blue-soft);
+      background: var(--white);
     }
 
     .projects-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 18px;
+      gap: 17px;
     }
 
     .project-card {
       background: var(--white);
-      padding: 25px;
+      padding: 23px;
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      transition: all 0.25s ease;
+      transition: all .25s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
     }
 
     .project-card:hover {
       transform: translateY(-4px);
       box-shadow: var(--shadow);
+      border-color: #B9CBE0;
     }
 
     .project-tag {
@@ -491,48 +567,57 @@
       border-radius: 4px;
       font-size: 10px;
       font-weight: 800;
-      letter-spacing: 0.7px;
+      letter-spacing: .7px;
       text-transform: uppercase;
-      margin-bottom: 13px;
+      margin-bottom: 12px;
     }
 
     .project-card h3 {
       color: var(--navy);
       font-family: 'Manrope', sans-serif;
-      font-size: 19px;
+      font-size: 18px;
       margin-bottom: 8px;
     }
 
     .project-card p {
       color: var(--muted);
       font-size: 13px;
-      margin-bottom: 16px;
+      margin-bottom: 15px;
+    }
+
+    .project-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px 15px;
+      margin-top: auto;
     }
 
     .project-link {
       color: var(--blue);
-      font-size: 13px;
+      font-size: 12px;
       font-weight: 800;
+      transition: color .2s ease;
     }
 
     .project-link:hover {
       color: var(--navy);
+      text-decoration: underline;
     }
 
     /* =========================================
-       9. HOW I WORK
+       10. APPROACH
     ========================================= */
     .approach-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 15px;
+      gap: 14px;
     }
 
     .approach-item {
       border-top: 2px solid var(--blue);
-      padding: 16px 13px;
+      padding: 15px 13px;
       background: var(--blue-soft);
-      border-radius: 0 0 9px 9px;
+      border-radius: 0 0 8px 8px;
     }
 
     .approach-item strong {
@@ -548,17 +633,17 @@
     }
 
     /* =========================================
-       10. CONTACT SECTION
+       11. CONTACT
     ========================================= */
     .contact-section {
       background: var(--navy);
       color: var(--white);
-      padding: 65px 0;
+      padding: 62px 0;
     }
 
     .contact-grid {
       display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
+      grid-template-columns: 1.1fr .9fr;
       gap: 40px;
       align-items: center;
     }
@@ -580,7 +665,7 @@
 
     .contact-links {
       display: grid;
-      gap: 12px;
+      gap: 11px;
     }
 
     .contact-link {
@@ -588,16 +673,16 @@
       align-items: center;
       gap: 12px;
       padding: 13px 15px;
-      border: 1px solid rgba(255,255,255,0.2);
+      border: 1px solid rgba(255,255,255,.2);
       border-radius: 8px;
       color: var(--white);
       font-size: 13px;
-      transition: all 0.2s ease;
       overflow-wrap: anywhere;
+      transition: all .2s ease;
     }
 
     .contact-link:hover {
-      background: rgba(255,255,255,0.1);
+      background: rgba(255,255,255,.1);
       border-color: #AFC9E8;
     }
 
@@ -615,8 +700,8 @@
       border-radius: 7px;
       font-size: 13px;
       font-weight: 800;
-      margin-top: 22px;
-      transition: all 0.2s ease;
+      margin-top: 21px;
+      transition: all .2s ease;
     }
 
     .contact-button:hover {
@@ -625,7 +710,7 @@
     }
 
     /* =========================================
-       11. FOOTER
+       12. FOOTER
     ========================================= */
     .footer {
       background: #10213B;
@@ -643,7 +728,7 @@
 
     .footer a {
       color: var(--white);
-      transition: color 0.2s ease;
+      transition: color .2s ease;
     }
 
     .footer a:hover {
@@ -651,14 +736,20 @@
     }
 
     /* =========================================
-       12. RESPONSIVE DESIGN
+       13. RESPONSIVE DESIGN
     ========================================= */
     @media (max-width: 900px) {
       .hero-grid {
-        gap: 35px;
+        gap: 30px;
+        grid-template-columns: .8fr 1.2fr;
       }
 
-      .expertise-grid {
+      .hero-photo {
+        height: 380px;
+      }
+
+      .expertise-grid,
+      .markets-grid {
         grid-template-columns: repeat(2, 1fr);
       }
 
@@ -667,7 +758,7 @@
       }
 
       .nav-links {
-        gap: 14px;
+        gap: 13px;
       }
     }
 
@@ -677,15 +768,15 @@
       }
 
       .section {
-        padding: 48px 0;
+        padding: 47px 0;
       }
 
       .nav {
         min-height: auto;
-        padding: 15px 0;
+        padding: 14px 0;
         align-items: flex-start;
         flex-direction: column;
-        gap: 12px;
+        gap: 11px;
       }
 
       .nav-links {
@@ -705,31 +796,25 @@
       }
 
       .hero {
-        padding: 42px 0 48px;
+        padding: 38px 0 45px;
       }
 
       .hero-grid {
         grid-template-columns: 1fr;
-        gap: 28px;
-      }
-
-      .hero-content {
-        order: 1;
+        gap: 27px;
       }
 
       .hero-photo-wrap {
-        order: 0;
-        justify-self: start;
         max-width: 270px;
         margin: 0 auto;
       }
 
       .hero-photo {
-        height: 310px;
+        height: 320px;
       }
 
       .photo-caption {
-        left: -10px;
+        right: -10px;
       }
 
       .hero h1 {
@@ -751,19 +836,16 @@
       .about-grid,
       .contact-grid {
         grid-template-columns: 1fr;
-        gap: 25px;
+        gap: 24px;
       }
 
-      .expertise-grid,
+      .specialization-grid,
       .projects-grid {
         grid-template-columns: 1fr;
       }
 
-      .strengths {
-        grid-template-columns: 1fr 1fr;
-      }
-
-      .approach-grid {
+      .expertise-grid,
+      .markets-grid {
         grid-template-columns: 1fr 1fr;
       }
 
@@ -773,12 +855,13 @@
       }
     }
 
-    @media (max-width: 380px) {
+    @media (max-width: 390px) {
       .hero h1 {
         font-size: 34px;
       }
 
-      .strengths,
+      .expertise-grid,
+      .markets-grid,
       .approach-grid {
         grid-template-columns: 1fr;
       }
@@ -793,7 +876,7 @@
     }
 
     /* =========================================
-       13. ACCESSIBILITY
+       14. ACCESSIBILITY
     ========================================= */
     a:focus-visible {
       outline: 3px solid #78A8DF;
@@ -808,7 +891,7 @@
       *,
       *::before,
       *::after {
-        transition-duration: 0.01ms !important;
+        transition-duration: .01ms !important;
       }
     }
   </style>
@@ -817,7 +900,7 @@
 <body>
 
   <!-- =========================================
-       HEADER
+       HEADER & NAVIGATION
   ========================================== -->
   <header class="header">
     <div class="container nav">
@@ -826,10 +909,11 @@
       <nav aria-label="Main navigation">
         <ul class="nav-links">
           <li><a href="#about">About</a></li>
+          <li><a href="#specializations">Specializations</a></li>
           <li><a href="#expertise">Expertise</a></li>
-          <li><a href="#industries">Industries</a></li>
+          <li><a href="#markets">Markets</a></li>
           <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact" class="nav-cta">Let's Connect</a></li>
+          <li><a href="#contact" class="nav-cta">Contact</a></li>
         </ul>
       </nav>
     </div>
@@ -838,42 +922,11 @@
   <main>
 
     <!-- =========================================
-         HERO
+         HERO SECTION
+         PHOTO ON THE LEFT
     ========================================== -->
     <section class="hero" id="home">
       <div class="container hero-grid">
-
-        <div class="hero-content">
-          <div class="availability">
-            <span class="availability-dot"></span>
-            Business Growth · Digital Strategy · Partnerships
-          </div>
-
-          <h1>
-            Marianna<br>
-            <span>Ter-Vardanyan</span>
-          </h1>
-
-          <p class="hero-role">
-            Head of International Business Development & Partnerships
-          </p>
-
-          <p class="hero-description">
-            I help businesses grow through strategic partnerships,
-            international business development, affiliate marketing,
-            performance marketing and digital solutions. With 9+ years
-            of international experience, I combine commercial strategy
-            with hands-on execution to build partnerships and create
-            sustainable growth opportunities.
-          </p>
-
-          <div class="hero-buttons">
-            <a href="#contact" class="btn btn-primary">Let's Work Together</a>
-            <a href="https://drive.google.com/file/d/1mzMm-FNDA0phFbcVMGb_yrzq_wcJxJyh/view"
-               target="_blank" rel="noopener noreferrer"
-               class="btn btn-outline">View My CV ↗</a>
-          </div>
-        </div>
 
         <div class="hero-photo-wrap">
           <img
@@ -882,9 +935,45 @@
             class="hero-photo"
             fetchpriority="high"
           >
+
           <div class="photo-caption">
             International Business & Growth
-            <span>Strategic thinking. Meaningful partnerships.</span>
+            <span>Strategy · Partnerships · Digital Solutions</span>
+          </div>
+        </div>
+
+        <div class="hero-content">
+          <div class="availability">
+            <span class="availability-dot"></span>
+            Business Development · Affiliate Growth · Digital Solutions
+          </div>
+
+          <h1>
+            Marianna<br>
+            <span>Ter-Vardanyan</span>
+          </h1>
+
+          <p class="hero-role">
+            International Business Development & Partnerships Professional
+          </p>
+
+          <p class="hero-description">
+            Building strategic partnerships, developing international
+            business opportunities and creating digital solutions
+            that support business growth. Combining commercial
+            experience with hands-on website development and
+            e-commerce execution.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#contact" class="btn btn-primary">Let's Work Together</a>
+
+            <a
+              href="https://drive.google.com/file/d/1mzMm-FNDA0phFbcVMGb_yrzq_wcJxJyh/view"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >View My CV ↗</a>
           </div>
         </div>
 
@@ -894,11 +983,11 @@
     <!-- =========================================
          EXPERIENCE HIGHLIGHTS
     ========================================== -->
-    <section class="highlights" aria-label="Professional highlights">
+    <section class="highlights">
       <div class="container highlight-grid">
 
         <div class="highlight">
-          <strong>9+</strong>
+          <strong>7+</strong>
           <span>Years of Experience</span>
         </div>
 
@@ -913,53 +1002,73 @@
         </div>
 
         <div class="highlight">
-          <strong>Multi</strong>
-          <span>Industry Expertise</span>
+          <strong>2</strong>
+          <span>Professional Specializations</span>
         </div>
 
       </div>
     </section>
 
     <!-- =========================================
-         ABOUT
+         ABOUT ME
     ========================================== -->
     <section class="section" id="about">
       <div class="container">
 
         <div class="section-heading">
           <span class="eyebrow">About Me</span>
-          <h2>Connecting Strategy, People & Growth</h2>
+          <h2>Business Growth, Partnerships & Digital Solutions</h2>
         </div>
 
         <div class="about-grid">
 
           <div class="about-text">
+
             <p>
-              I am an international business development and partnerships
-              professional with a background spanning affiliate and
-              performance marketing, telecommunications, and
-              intergovernmental sectors.
+              I am an international business development and affiliate
+              marketing professional with 7+ years of experience
+              developing strategic partnerships, managing affiliate
+              relationships, identifying commercial opportunities,
+              and supporting business growth across the digital industry.
+              My background spans affiliate and performance marketing,
+              telecommunications, and intergovernmental sectors.
             </p>
 
             <p>
               Throughout my career, I have built business development
               functions, managed teams, developed international
               relationships and negotiated strategic partnerships
-              across multiple markets and industries.
+              across multiple markets and industries. My experience
+              covers the full partnership lifecycle — from identifying
+              opportunities and opening new markets to negotiations,
+              onboarding, account management, optimization and
+              long-term growth.
             </p>
 
             <p>
-              My experience covers the full partnership lifecycle —
-              from identifying opportunities and opening new markets
-              to negotiations, onboarding, account management,
-              optimization and long-term growth.
+              My experience spans iGaming, cryptocurrency, blockchain,
+              affiliate marketing, mobile marketing, performance
+              marketing, and digital marketing agencies. I focus on
+              building valuable B2B relationships, developing partner
+              networks, negotiating commercial agreements, and
+              exploring opportunities across international markets.
             </p>
 
             <p>
-              Alongside business development, I build and improve
-              digital experiences through Shopify and custom
-              HTML/CSS websites, combining commercial understanding
+              Alongside my business development career, I build and
+              improve websites using Shopify and GitHub-based
+              technologies. I work with entrepreneurs, startups,
+              and established businesses on online presence,
+              ecommerce stores, landing pages, and better digital
+              experiences — combining commercial understanding
               with practical website execution.
+            </p>
+
+            <p>
+              My background also includes humanitarian and NGO
+              experience, including the Armenian Red Cross Society.
+              I bring together commercial thinking, relationship
+              building, creativity, and hands-on digital execution.
             </p>
 
             <div class="about-note">
@@ -967,6 +1076,7 @@
               opportunity, build the right relationships and turn
               strategy into measurable progress.
             </div>
+
           </div>
 
           <div class="strengths">
@@ -1003,6 +1113,11 @@
 
             <div class="strength">
               <span class="strength-icon">↗</span>
+              Shopify Store Development
+            </div>
+
+            <div class="strength">
+              <span class="strength-icon">↗</span>
               Market Expansion
             </div>
 
@@ -1012,85 +1127,126 @@
             </div>
 
           </div>
+
         </div>
       </div>
     </section>
 
     <!-- =========================================
-         EXPERTISE & SERVICES
+         TWO PROFESSIONAL SPECIALIZATIONS
     ========================================== -->
-    <section class="section expertise-section" id="expertise">
+    <section class="section specializations" id="specializations">
       <div class="container">
 
         <div class="section-heading">
-          <span class="eyebrow">What I Do</span>
-          <h2>Expertise & Services</h2>
+          <span class="eyebrow">What I Specialize In</span>
+          <h2>Two Areas of Expertise</h2>
           <p class="section-description">
-            A combination of commercial strategy, partnership
-            development and hands-on digital execution.
+            Combining international business development and
+            affiliate growth with practical website development
+            and digital solutions.
+          </p>
+        </div>
+
+        <div class="specialization-grid">
+
+          <article class="specialization-card">
+            <div class="specialization-number">01 / BUSINESS GROWTH</div>
+
+            <h3>Business Development & Affiliate Growth</h3>
+
+            <p>
+              Connecting brands with the right partners, developing
+              commercial relationships, and identifying opportunities
+              for sustainable growth across international digital markets.
+            </p>
+
+            <div class="skill-tags">
+              <span class="skill-tag">iGaming</span>
+              <span class="skill-tag">Crypto & Web3</span>
+              <span class="skill-tag">Affiliate Networks</span>
+              <span class="skill-tag">Mobile Marketing</span>
+              <span class="skill-tag">Performance Marketing</span>
+              <span class="skill-tag">Digital Agencies</span>
+            </div>
+          </article>
+
+          <article class="specialization-card">
+            <div class="specialization-number">02 / DIGITAL SOLUTIONS</div>
+
+            <h3>Website Development & Digital Solutions</h3>
+
+            <p>
+              Building websites from scratch, developing Shopify stores,
+              creating custom landing pages, improving existing websites,
+              and refining ecommerce experiences.
+            </p>
+
+            <div class="skill-tags">
+              <span class="skill-tag">Shopify</span>
+              <span class="skill-tag">Custom Liquid</span>
+              <span class="skill-tag">HTML & CSS</span>
+              <span class="skill-tag">GitHub</span>
+              <span class="skill-tag">Landing Pages</span>
+              <span class="skill-tag">E-commerce</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         EXPERTISE
+    ========================================== -->
+    <section class="section" id="expertise">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">Core Competencies</span>
+          <h2>Professional Expertise</h2>
+          <p class="section-description">
+            A broad skill set covering commercial growth,
+            partnerships, leadership and digital execution.
           </p>
         </div>
 
         <div class="expertise-grid">
 
           <article class="expertise-card">
-            <div class="card-number">01 / BUSINESS</div>
-            <h3>Business Development</h3>
-            <p>
-              Developing business strategies, identifying new
-              opportunities, expanding into international markets
-              and building sustainable revenue channels.
-            </p>
+            <h3><span class="arrow">↗</span>International Business Development</h3>
           </article>
 
           <article class="expertise-card">
-            <div class="card-number">02 / PARTNERSHIPS</div>
-            <h3>Strategic Partnerships</h3>
-            <p>
-              Building and managing relationships with advertisers,
-              publishers, affiliate networks, brands and strategic
-              business partners.
-            </p>
+            <h3><span class="arrow">↗</span>Strategic Partnerships</h3>
           </article>
 
           <article class="expertise-card">
-            <div class="card-number">03 / AFFILIATE</div>
-            <h3>Affiliate Marketing</h3>
-            <p>
-              Affiliate program development, partner acquisition,
-              commercial negotiations, commission structures,
-              account management and optimization.
-            </p>
+            <h3><span class="arrow">↗</span>Affiliate & Performance Marketing</h3>
           </article>
 
           <article class="expertise-card">
-            <div class="card-number">04 / DIGITAL</div>
-            <h3>Website Development</h3>
-            <p>
-              Building new websites from scratch using Shopify
-              and HTML/CSS, with a focus on professional design,
-              usability and business goals.
-            </p>
+            <h3><span class="arrow">↗</span>Sales Strategy & Negotiations</h3>
           </article>
 
           <article class="expertise-card">
-            <div class="card-number">05 / E-COMMERCE</div>
-            <h3>Shopify Store Development</h3>
-            <p>
-              Shopify store setup, theme customization, landing
-              pages, product pages, app integrations, design
-              improvements and troubleshooting.
-            </p>
+            <h3><span class="arrow">↗</span>Team Leadership & Management</h3>
           </article>
 
           <article class="expertise-card">
-            <div class="card-number">06 / OPTIMIZATION</div>
-            <h3>Digital Growth & Optimization</h3>
-            <p>
-              Improving existing websites, user journeys,
-              product presentation, conversion-focused layouts
-              and overall digital business performance.
-            </p>
+            <h3><span class="arrow">↗</span>Website Development & Optimization</h3>
+          </article>
+
+          <article class="expertise-card">
+            <h3><span class="arrow">↗</span>Shopify Store Development</h3>
+          </article>
+
+          <article class="expertise-card">
+            <h3><span class="arrow">↗</span>Market Expansion</h3>
+          </article>
+
+          <article class="expertise-card">
+            <h3><span class="arrow">↗</span>Account Management</h3>
           </article>
 
         </div>
@@ -1098,103 +1254,208 @@
     </section>
 
     <!-- =========================================
-         INDUSTRIES
+         MARKETS & INDUSTRIES
     ========================================== -->
-    <section class="section" id="industries">
+    <section class="section markets-section" id="markets">
       <div class="container">
 
         <div class="section-heading">
           <span class="eyebrow">Industry Experience</span>
-          <h2>Industries & Markets</h2>
+          <h2>Markets & Industries</h2>
           <p class="section-description">
-            Experience across different business models,
-            international markets and digital ecosystems.
+            Experience across international digital markets,
+            business models, partner ecosystems and acquisition channels.
           </p>
         </div>
 
-        <div class="industry-grid">
-          <span class="industry">iGaming & Betting</span>
-          <span class="industry">Affiliate Marketing</span>
-          <span class="industry">Crypto & Trading</span>
-          <span class="industry">Fintech & Banking</span>
-          <span class="industry">E-commerce</span>
-          <span class="industry">Mobile Marketing</span>
-          <span class="industry">Performance Marketing</span>
-          <span class="industry">Telecommunications</span>
-          <span class="industry">Digital Advertising</span>
-          <span class="industry">Entertainment</span>
-          <span class="industry">Delivery</span>
-          <span class="industry">International Organizations</span>
-        </div>
+        <div class="markets-grid">
 
+          <article class="market-card">
+            <div class="market-number">01</div>
+            <h3>iGaming & Online Entertainment</h3>
+            <p>
+              Casino and sportsbook brands, gaming platforms,
+              affiliate programs, B2B providers, and international
+              market expansion.
+            </p>
+          </article>
+
+          <article class="market-card">
+            <div class="market-number">02</div>
+            <h3>Crypto, Blockchain & Web3</h3>
+            <p>
+              Cryptocurrency brands, exchanges, blockchain companies,
+              Web3 projects, affiliate programs, and strategic partnerships.
+            </p>
+          </article>
+
+          <article class="market-card">
+            <div class="market-number">03</div>
+            <h3>Affiliate Marketing & Networks</h3>
+            <p>
+              Affiliate agencies and networks, CPA models, advertisers,
+              publishers, partner acquisition, onboarding, and
+              account development.
+            </p>
+          </article>
+
+          <article class="market-card">
+            <div class="market-number">04</div>
+            <h3>Mobile Marketing & User Acquisition</h3>
+            <p>
+              Mobile marketing agencies, app marketing, user acquisition,
+              advertising platforms, and traffic partnerships.
+            </p>
+          </article>
+
+          <article class="market-card">
+            <div class="market-number">05</div>
+            <h3>Performance Marketing & Media Buying</h3>
+            <p>
+              Performance agencies, media buyers, digital advertising,
+              acquisition-focused businesses, and campaign partnerships.
+            </p>
+          </article>
+
+          <article class="market-card">
+            <div class="market-number">06</div>
+            <h3>Digital Marketing & Growth Agencies</h3>
+            <p>
+              Full-service agencies, growth consultancies, advertising
+              businesses, digital acquisition, and cross-market
+              collaborations.
+            </p>
+          </article>
+
+        </div>
       </div>
     </section>
 
     <!-- =========================================
-         DIGITAL PROJECTS
+         SELECTED PROJECTS
     ========================================== -->
     <section class="section projects-section" id="projects">
       <div class="container">
 
         <div class="section-heading">
           <span class="eyebrow">Selected Digital Work</span>
-          <h2>Websites & Digital Projects</h2>
+          <h2>Website Development & Projects</h2>
           <p class="section-description">
-            Practical digital projects combining design,
-            website development and commercial thinking.
+            Shopify stores, custom landing pages and digital
+            experiences designed around brand identity and business goals.
           </p>
         </div>
 
         <div class="projects-grid">
 
+          <!-- AURELLE STORE -->
           <article class="project-card">
             <span class="project-tag">Shopify · E-commerce</span>
             <h3>AURELLE — Luxury Skincare</h3>
             <p>
-              A luxury skincare e-commerce concept built with Shopify.
-              Includes store design, custom Liquid sections, product
-              and landing page development, brand presentation,
-              navigation and multilingual customization.
+              A luxury skincare ecommerce store developed with Shopify.
+              Featuring brand-focused design, custom Liquid sections,
+              product pages, store customization and multilingual
+              functionality.
             </p>
-            <span class="project-link">Shopify Store Development</span>
+            <div class="project-links">
+              <a
+                href="https://marianna-ter-vardanyan-70gxgc5e.myshopify.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >Visit AURELLE Store ↗</a>
+            </div>
           </article>
 
+          <!-- LUMIEL CANDLE LANDING PAGE -->
+          <article class="project-card">
+            <span class="project-tag">Shopify · Landing Page</span>
+            <h3>LUMIEL Candle — Product Landing Page</h3>
+            <p>
+              A dedicated product landing page for a candle brand,
+              designed to showcase the product, communicate its
+              identity and guide visitors toward purchase.
+            </p>
+            <div class="project-links">
+              <a
+                href="https://marianna-ter-vardanyan-70gxgc5e.myshopify.com/pages/landind-page-candle-lumiel"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >View Landing Page ↗</a>
+            </div>
+          </article>
+
+          <!-- LUMIEL FEBRUARY 14 -->
+          <article class="project-card">
+            <span class="project-tag">Shopify · Campaign Landing Page</span>
+            <h3>LUMIEL Candle — February 14 Edition</h3>
+            <p>
+              A seasonal candle landing page created for a
+              February 14 campaign, with dedicated visual
+              presentation and product-focused content.
+            </p>
+            <div class="project-links">
+              <a
+                href="https://marianna-ter-vardanyan-70gxgc5e.myshopify.com/pages/landing-page-candle"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >View Landing Page ↗</a>
+            </div>
+          </article>
+
+          <!-- AURELLE LANDING PAGE -->
+          <article class="project-card">
+            <span class="project-tag">Shopify · Custom Landing Page</span>
+            <h3>AURELLE — Custom Landing Page</h3>
+            <p>
+              A custom Shopify landing page created for a luxury
+              skincare brand, combining editorial design, product
+              storytelling and ecommerce-focused presentation.
+            </p>
+            <div class="project-links">
+              <a
+                href="https://marianna-ter-vardanyan-70gxgc5e.myshopify.com/pages/landing-page-test"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >View Landing Page ↗</a>
+            </div>
+          </article>
+
+          <!-- LUXURY TRAVEL WEBSITE -->
           <article class="project-card">
             <span class="project-tag">HTML · CSS · GitHub</span>
             <h3>Luxury Travel Concierge</h3>
             <p>
-              A premium travel concierge website concept focused
-              on elegant presentation, responsive design,
-              brand positioning and clear calls to action.
+              A premium travel website concept focused on refined
+              visual presentation, responsive design, brand
+              positioning and clear calls to action.
             </p>
-            <a
-              href="https://mariannatervardanyan.github.io/luxury-travel-concierge/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="project-link"
-            >View Website ↗</a>
+            <div class="project-links">
+              <a
+                href="https://mariannatervardanyan.github.io/luxury-travel-concierge/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >View Website ↗</a>
+            </div>
           </article>
 
+          <!-- CUSTOM WEBSITE DEVELOPMENT -->
           <article class="project-card">
-            <span class="project-tag">Website Development</span>
+            <span class="project-tag">Web Development · Digital Solutions</span>
             <h3>Custom Website Solutions</h3>
             <p>
-              Building responsive websites and landing pages
-              using HTML and CSS, with clean layouts,
-              consistent branding and user-friendly structure.
+              Building websites from scratch, creating responsive
+              layouts, improving existing websites, developing
+              landing pages and refining digital user experiences.
             </p>
-            <span class="project-link">HTML & CSS Development</span>
-          </article>
-
-          <article class="project-card">
-            <span class="project-tag">Business Strategy</span>
-            <h3>International Growth & Partnerships</h3>
-            <p>
-              Business development across international markets,
-              including partner acquisition, strategic negotiations,
-              commercial agreements and long-term account growth.
-            </p>
-            <span class="project-link">Business Development</span>
+            <div class="project-links">
+              <a href="#contact" class="project-link">Discuss a Project ↗</a>
+            </div>
           </article>
 
         </div>
@@ -1202,7 +1463,7 @@
     </section>
 
     <!-- =========================================
-         WORKING APPROACH
+         MY APPROACH
     ========================================== -->
     <section class="section">
       <div class="container">
@@ -1217,28 +1478,32 @@
           <div class="approach-item">
             <strong>01. Understand</strong>
             <p>
-              Learn the business, objectives, audience and challenges.
+              Understand the business, objectives, audience
+              and challenges.
             </p>
           </div>
 
           <div class="approach-item">
             <strong>02. Strategize</strong>
             <p>
-              Identify opportunities and define a practical direction.
+              Identify opportunities and define a practical
+              direction for growth.
             </p>
           </div>
 
           <div class="approach-item">
             <strong>03. Execute</strong>
             <p>
-              Build relationships, implement solutions and deliver.
+              Build relationships, implement solutions
+              and turn ideas into action.
             </p>
           </div>
 
           <div class="approach-item">
             <strong>04. Optimize</strong>
             <p>
-              Evaluate performance and identify further growth.
+              Evaluate performance and identify further
+              opportunities for improvement.
             </p>
           </div>
 
@@ -1258,45 +1523,53 @@
 
           <p>
             Open to business development opportunities,
-            strategic partnerships, consulting projects and
-            website development collaborations.
+            strategic partnerships, affiliate growth projects,
+            consulting and website development collaborations.
             Let's connect and explore how we can work together.
           </p>
 
-          <a href="mailto:mariannatervardanyan@gmail.com"
-             class="contact-button">
-            Start a Conversation ↗
-          </a>
+          <a
+            href="mailto:mariannatervardanyan@gmail.com"
+            class="contact-button"
+          >Start a Conversation ↗</a>
         </div>
 
         <div class="contact-links">
 
-          <a href="mailto:mariannatervardanyan@gmail.com"
-             class="contact-link">
+          <a
+            href="mailto:mariannatervardanyan@gmail.com"
+            class="contact-link"
+          >
             <span class="contact-icon">✉</span>
             mariannatervardanyan@gmail.com
           </a>
 
-          <a href="tel:+37493559016"
-             class="contact-link">
+          <a
+            href="tel:+37493559016"
+            class="contact-link"
+          >
             <span class="contact-icon">☎</span>
-            +374 93 590 16
+            +37493559016
           </a>
 
-          <a href="https://www.linkedin.com/in/marianna-ter-vardanyan/"
-             target="_blank"
-             rel="noopener noreferrer"
-             class="contact-link">
+          <a
+            href="https://www.linkedin.com/in/marianna-ter-vardanyan/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-link"
+          >
             <span class="contact-icon">in</span>
             Connect on LinkedIn ↗
           </a>
 
-          <a href="https://drive.google.com/file/d/1mzMm-FNDA0phFbcVMGb_yrzq_wcJxJyh/view"
-             target="_blank"
-             rel="noopener noreferrer"
-             class="contact-link">
+          <a
+            href="https://drive.google.com/file/d/1mzMm-FNDA0phFbcVMGb_yrzq_wcJxJyh/view"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-link"
+          >
             <span class="contact-icon">↓</span>
-            Download / View CV ↗
+            View / Download CV ↗
           </a>
 
         </div>
@@ -1311,7 +1584,7 @@
   <footer class="footer">
     <div class="container footer-content">
       <span>© 2026 Marianna Ter-Vardanyan. All rights reserved.</span>
-      <span>Business Development · Partnerships · Digital Growth</span>
+      <span>Business Development · Partnerships · Digital Solutions</span>
       <a href="#home">Back to top ↑</a>
     </div>
   </footer>
